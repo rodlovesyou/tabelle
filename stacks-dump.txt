@@ -5,6 +5,7 @@ no match 966500 000000000000000000011ada8812e1b93daabaea5f4f90b1920e8212a11a36ca
 no match 964181 000000000000000000012d54184acc8d9acbd368dfca5b08c29ce3b290da1dfb 000000000000000000008887e96e9c870bacabb2579cb57d450780abb0dedd48
 no match 963853 00000000000000000000ec5e4ceb3434e0dff696460ae35b83e18313bf59a108 00000000000000000000785a9bf2e3715e0bdd47f6754d0f79770eae6fcf1815
 missing consensus hash b4e77bc38559a13d22e6547ef25aab285bdb1cfd
+missing consensus hash 36f9a0cf566c6aec1072822ce0d8edf2a4ffff17
 980103 2 980101 9719775  2,000.00 42,224 637,500       s:18f86d6db2      -       c:07452f9884 i:17af1edc28 b:000000000000000000014520c     [13.3]SP1GW59G8T*[12.5]SP28K1Q1DY [14.1]SP30ZB6GC6 [15.3]SP32BY8X9P [11.8]SP32XP85GQ [7.8]SP3R6FGYD1 [10.2]SP8K31HEZ9 [14.9]SPVYF6M3FD 
 980104 ?    -            -       -        -                -            -            -            -       b:00000000000000000000f1526     [34.0]SP28K1Q1DY [38.3]SP30ZB6GC6 [27.7]SP8K31HEZ9 
 980105 2 980103 9719858  2,000.00 15,112 637,500       s:4f2e2c1d0e      -       c:d2114f75c8 i:392cfe6e7c b:000000000000000000005abb0     [13.3]SP1GW59G8T*[12.5]SP28K1Q1DY [14.1]SP30ZB6GC6 [15.3]SP32BY8X9P [11.8]SP32XP85GQ [7.8]SP3R6FGYD1 [10.2]SP8K31HEZ9 [14.9]SPVYF6M3FD 
@@ -1506,27 +1507,30 @@ missing consensus hash b4e77bc38559a13d22e6547ef25aab285bdb1cfd
 981601 2 981599 9822540  2,000.00 8,579, 530,000       s:9a73ba29eb      -       c:b4e1fd7068 i:7e699940be b:00000000000000000001afff5     [16.0]SP1GW59G8T [15.1]SP28K1Q1DY [16.0]SP30ZB6GC6 [14.2]SP32XP85GQ [9.4]SP3R6FGYD1 [11.3]SP8K31HEZ9 [17.9]SPPJE48THQ*
 981602 1 981601 9822559  1,000.00 96,250 617,500       s:6b4948e413      -       c:81d6c3ed4c i:8d062cb23a b:00000000000000000001a66a6     [13.8]SP1GW59G8T [13.0]SP28K1Q1DY [13.8]SP30ZB6GC6 [14.2]SP32BY8X9P [12.1]SP32XP85GQ*[8.1]SP3R6FGYD1 [9.7]SP8K31HEZ9 [15.4]SPPJE48THQ 
 981603 ?    -            -       -        -                -            -            -            -       b:00000000000000000000825ab     [24.5]SP1GW59G8T [23.0]SP28K1Q1DY [25.2]SP32BY8X9P [27.3]SPPJE48THQ 
+981604 2 981602 9822765  2,000.00 11,380 617,500       s:8a8cf7b53e      -       c:f901f4a68b i:21242ebf29 b:00000000000000000001c260a     [13.8]SP1GW59G8T [13.0]SP28K1Q1DY [13.8]SP30ZB6GC6 [14.2]SP32BY8X9P*[12.1]SP32XP85GQ [8.1]SP3R6FGYD1 [9.7]SP8K31HEZ9 [15.4]SPPJE48THQ 
+981605 ?    -            -       -        -                -            -            -            -       b:0000000000000000000024206     [100.0]SP28K1Q1DY 
+981606 2 981604 9822783  2,000.00 6,766, 617,500       s:a66fa5731f      -       c:2a516af0eb i:718f26d21d b:0000000000000000000104a18     [13.8]SP1GW59G8T [13.0]SP28K1Q1DY*[13.8]SP30ZB6GC6 [14.2]SP32BY8X9P [12.1]SP32XP85GQ [8.1]SP3R6FGYD1 [9.7]SP8K31HEZ9 [15.4]SPPJE48THQ 
 ┌─┬─────────────────────────────────────────┬──────────────────────────────────┬────────────┬──────┬──────┬───────────┬──────┬────────┬───────┬───────┬───────┬──────┬─────────┐
 │ │                              STX address│                       BTC address│actual wins/│actual│ won %│       paid│  last│lifetime│rewards│matured│pending│ theo.│ share of│
 │ │                                         │                                  │ total wins/│ win %│      │   satoshis│  paid│ rewards│       │rewards│rewards│ win %│ pending │
 │ │                                         │                                  │ total mined│      │      │           │      │        │       │       │       │      │rewards %│
-│$│ SPPJE48THQNANJEXP8JSP7RJY3GBE7QDKFGBKPZA│157kD3SLWFZ9eu9jfwrAfXNpqhwZrV1w3L│    0/57/476│ 0.00%│11.97%│ 37,731,000│95,000│        │       │       │       │13.69%│         │
-│$│SP32BY8X9P450XXQBS4CJYJ2YM1Y31X7NX3F6XYPM│1JwJRC4Ye4Kd1kQAKnjTQruNFHhmkyyMPV│   0/141/977│ 0.00%│14.43%│ 94,657,500│87,500│        │       │       │       │16.04%│         │
-│$│SP30ZB6GC6D95BF9QV9CB43TZCAJ70SWYW08YZEZA│1JgZdjTDqkaSUMgk196nB43gz9i8hQ6AjC│   0/121/932│ 0.00%│12.98%│ 77,480,000│85,000│        │       │       │       │13.43%│         │
-│$│SP1GW59G8T3F3SYNB3PY3KT73RPXH7H42HBCGR8M7│19uuj2bHdnQjH2mes5iFPthcV7xeGsqnVg│   0/153/985│ 0.00%│15.53%│ 83,725,000│85,000│        │       │       │       │14.11%│         │
-│$│SP28K1Q1DYG0PA25VSF1ZWBFMFD515XBHNF0RZ9DA│1EEhWg33LwchU3ZmdVht2N9cW2AgZ8keyp│  0/136/1384│ 0.00%│ 9.83%│110,720,000│80,000│        │       │       │       │18.45%│         │
-│$│SP32XP85GQ2SBKHQY1SMGGW42FPN041ZJ0ZC5CFQ5│1K3Ad3tkUN7SiqhBfATectcZarhWk54skr│   0/113/946│ 0.00%│11.95%│ 70,950,000│75,000│        │       │       │       │12.13%│         │
-│$│ SP8K31HEZ92FXKSP5FBSNRE1RGVH570E80X4M1K2│12ZupG4aVebQtgzxWKMrc8eVrWsNtSKAFG│   0/103/947│ 0.00%│10.88%│ 57,095,000│60,000│        │       │       │       │ 9.77%│         │
-│$│SP3R6FGYD1TTCYM09DY060QJRK0R98JDD2BDQS3QT│1Nv9UkLxZ6go4XVs2CmunoiRKLHVZS7GFv│    0/70/947│ 0.00%│ 7.39%│ 47,350,000│50,000│        │       │       │       │ 8.11%│         │
+│$│ SPPJE48THQNANJEXP8JSP7RJY3GBE7QDKFGBKPZA│157kD3SLWFZ9eu9jfwrAfXNpqhwZrV1w3L│    0/57/478│ 0.00%│11.92%│ 37,921,000│95,000│        │       │       │       │13.69%│         │
+│$│SP32BY8X9P450XXQBS4CJYJ2YM1Y31X7NX3F6XYPM│1JwJRC4Ye4Kd1kQAKnjTQruNFHhmkyyMPV│   0/142/979│ 0.00%│14.50%│ 94,832,500│87,500│        │       │       │       │16.04%│         │
+│$│SP30ZB6GC6D95BF9QV9CB43TZCAJ70SWYW08YZEZA│1JgZdjTDqkaSUMgk196nB43gz9i8hQ6AjC│   0/121/934│ 0.00%│12.96%│ 77,650,000│85,000│        │       │       │       │13.43%│         │
+│$│SP1GW59G8T3F3SYNB3PY3KT73RPXH7H42HBCGR8M7│19uuj2bHdnQjH2mes5iFPthcV7xeGsqnVg│   0/153/987│ 0.00%│15.50%│ 83,895,000│85,000│        │       │       │       │14.11%│         │
+│$│SP28K1Q1DYG0PA25VSF1ZWBFMFD515XBHNF0RZ9DA│1EEhWg33LwchU3ZmdVht2N9cW2AgZ8keyp│  0/137/1387│ 0.00%│ 9.88%│110,960,000│80,000│        │       │       │       │18.46%│         │
+│$│SP32XP85GQ2SBKHQY1SMGGW42FPN041ZJ0ZC5CFQ5│1K3Ad3tkUN7SiqhBfATectcZarhWk54skr│   0/113/948│ 0.00%│11.92%│ 71,100,000│75,000│        │       │       │       │12.13%│         │
+│$│ SP8K31HEZ92FXKSP5FBSNRE1RGVH570E80X4M1K2│12ZupG4aVebQtgzxWKMrc8eVrWsNtSKAFG│   0/103/949│ 0.00%│10.85%│ 57,215,000│60,000│        │       │       │       │ 9.77%│         │
+│$│SP3R6FGYD1TTCYM09DY060QJRK0R98JDD2BDQS3QT│1Nv9UkLxZ6go4XVs2CmunoiRKLHVZS7GFv│    0/70/949│ 0.00%│ 7.38%│ 47,450,000│50,000│        │       │       │       │ 8.11%│         │
 └─┴─────────────────────────────────────────┴──────────────────────────────────┴────────────┴──────┴──────┴───────────┴──────┴────────┴───────┴───────┴───────┴──────┴─────────┘
 Statistics ========================================================================================================================
-miners (last block): 4
+miners (last block): 8
 miners (overall): 344
 miners (won rewards): 0
-total commit (last block): 0 sats
-block reward (last block): 0.00 STX
-btc blocks: 1501
-empty btc blocks: 501
+total commit (last block): 617,500 sats
+block reward (last block): 2,000.00 STX
+btc blocks: 1504
+empty btc blocks: 502
 actual_win_total: 0
 orphaned blocks: 0
-incorrect blocks: 1000
+incorrect blocks: 1002
